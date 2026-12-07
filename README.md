@@ -156,3 +156,9 @@ docker compose --env-file .env.docker logs -f
 ```
 
 Docker 说明：[docs/docker.md](docs/docker.md)
+
+## 公网部署
+
+Week 9 的 Ubuntu 云服务器部署步骤见：
+
+[docs/deployment.md](docs/deployment.md)
