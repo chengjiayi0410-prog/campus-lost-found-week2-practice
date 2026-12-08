@@ -41,6 +41,23 @@ chmod +x scripts/*.sh
 
 如果脚本把你的用户加入了 `docker` 组，先退出 SSH 会话并重新登录。
 
+### 大陆服务器访问 Docker Hub 超时
+
+腾讯云大陆实例访问 Docker Hub 可能超时。确认腾讯云内部镜像站可用后，可以配置：
+
+```bash
+curl -I --max-time 10 https://mirror.ccs.tencentyun.com/v2/
+
+echo '{"registry-mirrors":["https://mirror.ccs.tencentyun.com"]}' \
+  | sudo tee /etc/docker/daemon.json
+
+sudo systemctl daemon-reload
+sudo systemctl restart docker
+sudo docker pull nginx:alpine
+```
+
+其他云厂商或网络环境应使用对应服务商提供的镜像加速地址，不要使用来源不明的镜像站。
+
 ## 2. 生成生产环境变量
 
 将 `http://203.0.113.10` 替换成服务器真实公网 IP：

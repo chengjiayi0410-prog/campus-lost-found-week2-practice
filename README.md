@@ -2,7 +2,9 @@
 
 一个面向校园的失物与招领信息平台。用户可以搜索物品、按类型和分类筛选、查看详情、注册登录、发布信息，管理员可以删除违规内容。
 
-当前进度：**第 8 周 Docker Compose 一键启动**。
+当前进度：**第 9 周公网部署完成**。
+
+在线 Demo：[http://1.12.220.48](http://1.12.220.48)
 
 ![CI](https://github.com/chengjiayi0410-prog/campus-lost-found-week2-practice/actions/workflows/ci.yml/badge.svg)
 
